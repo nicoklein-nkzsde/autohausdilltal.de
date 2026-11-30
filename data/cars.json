@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-11-28T21:44:16+00:00",
+  "syncedAt": "2026-11-30T12:59:05+00:00",
   "source": "live",
-  "count": 24,
+  "count": 25,
   "cars": [
     {
       "id": 1,
@@ -645,6 +645,38 @@
     },
     {
       "id": 21,
+      "make": "Volkswagen",
+      "model": "Passat Variant",
+      "name": "Volkswagen Passat Variant",
+      "variant": "Business 1.Hand Sitzheizung, AHK",
+      "type": "KOMBI",
+      "year": 2022,
+      "ez": "11/2022",
+      "km": 174000,
+      "ps": 150,
+      "kw": 110,
+      "fuel": "Diesel",
+      "gear": "",
+      "price": 14995,
+      "condition": "Gebraucht",
+      "unfallfrei": "Ja",
+      "hubraum": "",
+      "schadstoff": "",
+      "scheckheft": "",
+      "nichtraucher": "",
+      "vorbesitzer": 0,
+      "tueren": "",
+      "sitzplaetze": 0,
+      "aussenfarbe": "",
+      "innenfarbe": "",
+      "polsterung": "",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/7f/7ff2960e-3b19-4a0b-ab90-fd0abd61987f?rule=mo-1600",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "guarantee": false,
+      "adId": ""
+    },
+    {
+      "id": 22,
       "make": "Opel",
       "model": "Mokka",
       "name": "Opel Mokka",
@@ -676,11 +708,11 @@
       "adId": ""
     },
     {
-      "id": 22,
+      "id": 23,
       "make": "Fiat",
-      "model": "500e 500",
-      "name": "Fiat 500e 500",
-      "variant": "e Icon, Inspektion Neu, Kamera",
+      "model": "500 e",
+      "name": "Fiat 500 e",
+      "variant": "Icon, Inspektion Neu, Kamera, Standheizung",
       "type": "",
       "year": 2022,
       "ez": "06/2022",
@@ -708,7 +740,7 @@
       "adId": ""
     },
     {
-      "id": 23,
+      "id": 24,
       "make": "Opel",
       "model": "Corsa F",
       "name": "Opel Corsa F",
@@ -740,7 +772,7 @@
       "adId": ""
     },
     {
-      "id": 24,
+      "id": 25,
       "make": "Suzuki",
       "model": "Jimny",
       "name": "Suzuki Jimny",
@@ -767,9 +799,9 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/4d/4d16d36d-dd8e-41a3-add1-116e10391441?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=55305453994752",
+      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=58873065593248",
       "guarantee": false,
-      "adId": "55305453994752"
+      "adId": "58873065593248"
     }
   ]
 }
