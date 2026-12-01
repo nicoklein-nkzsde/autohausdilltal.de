@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T12:59:05+00:00",
+  "syncedAt": "2026-12-01T12:44:59+00:00",
   "source": "live",
   "count": 25,
   "cars": [
@@ -69,6 +69,38 @@
     },
     {
       "id": 3,
+      "make": "Mercedes-Benz",
+      "model": "A",
+      "name": "Mercedes-Benz A",
+      "variant": "200#SHZ#Kamera#NAVI",
+      "type": "",
+      "year": 2019,
+      "ez": "08/2019",
+      "km": 85250,
+      "ps": 163,
+      "kw": 120,
+      "fuel": "Benzin",
+      "gear": "",
+      "price": 17395,
+      "condition": "Gebraucht",
+      "unfallfrei": "Ja",
+      "hubraum": "",
+      "schadstoff": "",
+      "scheckheft": "",
+      "nichtraucher": "",
+      "vorbesitzer": 0,
+      "tueren": "",
+      "sitzplaetze": 0,
+      "aussenfarbe": "",
+      "innenfarbe": "",
+      "polsterung": "",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/2f/2fc2eefb-872f-4d95-89c3-cddfb8f5a914?rule=mo-1600",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "guarantee": false,
+      "adId": ""
+    },
+    {
+      "id": 4,
       "make": "BMW",
       "model": "Limousine",
       "name": "BMW Limousine",
@@ -100,7 +132,7 @@
       "adId": ""
     },
     {
-      "id": 4,
+      "id": 5,
       "make": "Mercedes-Benz",
       "model": "E 250",
       "name": "Mercedes-Benz E 250",
@@ -132,7 +164,7 @@
       "adId": ""
     },
     {
-      "id": 5,
+      "id": 6,
       "make": "BMW",
       "model": "Coupe 320",
       "name": "BMW Coupe 320",
@@ -164,7 +196,7 @@
       "adId": ""
     },
     {
-      "id": 6,
+      "id": 7,
       "make": "Volkswagen",
       "model": "Caddy",
       "name": "Volkswagen Caddy",
@@ -196,7 +228,7 @@
       "adId": ""
     },
     {
-      "id": 7,
+      "id": 8,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -228,7 +260,7 @@
       "adId": ""
     },
     {
-      "id": 8,
+      "id": 9,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -260,7 +292,7 @@
       "adId": ""
     },
     {
-      "id": 9,
+      "id": 10,
       "make": "SEAT",
       "model": "Leon",
       "name": "SEAT Leon",
@@ -292,7 +324,7 @@
       "adId": ""
     },
     {
-      "id": 10,
+      "id": 11,
       "make": "MINI",
       "model": "COOPER Countryman",
       "name": "MINI COOPER Countryman",
@@ -324,7 +356,7 @@
       "adId": ""
     },
     {
-      "id": 11,
+      "id": 12,
       "make": "Volkswagen",
       "model": "Golf",
       "name": "Volkswagen Golf",
@@ -356,7 +388,7 @@
       "adId": ""
     },
     {
-      "id": 12,
+      "id": 13,
       "make": "BMW",
       "model": "118",
       "name": "BMW 118",
@@ -388,7 +420,7 @@
       "adId": ""
     },
     {
-      "id": 13,
+      "id": 14,
       "make": "Ford",
       "model": "Kuga",
       "name": "Ford Kuga",
@@ -420,7 +452,7 @@
       "adId": ""
     },
     {
-      "id": 14,
+      "id": 15,
       "make": "Opel",
       "model": "Corsa E",
       "name": "Opel Corsa E",
@@ -446,13 +478,13 @@
       "aussenfarbe": "",
       "innenfarbe": "",
       "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/27/2762730f-7c3b-434b-8502-ae3faec6661d?rule=mo-1600",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/d6/d65013d7-1afc-4df0-babf-5af1db9f8c6d?rule=mo-1600",
       "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
       "adId": ""
     },
     {
-      "id": 15,
+      "id": 16,
       "make": "Kia",
       "model": "Sportage",
       "name": "Kia Sportage",
@@ -484,7 +516,7 @@
       "adId": ""
     },
     {
-      "id": 16,
+      "id": 17,
       "make": "BMW",
       "model": "530 d",
       "name": "BMW 530 d",
@@ -516,7 +548,7 @@
       "adId": ""
     },
     {
-      "id": 17,
+      "id": 18,
       "make": "Opel",
       "model": "Insignia B",
       "name": "Opel Insignia B",
@@ -548,7 +580,7 @@
       "adId": ""
     },
     {
-      "id": 18,
+      "id": 19,
       "make": "Opel",
       "model": "Astra",
       "name": "Opel Astra",
@@ -580,7 +612,7 @@
       "adId": ""
     },
     {
-      "id": 19,
+      "id": 20,
       "make": "BMW",
       "model": "Touring 540",
       "name": "BMW Touring 540",
@@ -607,12 +639,12 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/dd/dd189f38-3108-44e2-bf11-ec4e6e01cde6?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=51751027383200",
       "guarantee": false,
-      "adId": ""
+      "adId": "51751027383200"
     },
     {
-      "id": 20,
+      "id": 21,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -639,12 +671,12 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/a1/a1227688-ae59-4c89-80f5-49db86c339cf?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=51751027383200",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
-      "adId": "51751027383200"
+      "adId": ""
     },
     {
-      "id": 21,
+      "id": 22,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -676,7 +708,7 @@
       "adId": ""
     },
     {
-      "id": 22,
+      "id": 23,
       "make": "Opel",
       "model": "Mokka",
       "name": "Opel Mokka",
@@ -708,7 +740,7 @@
       "adId": ""
     },
     {
-      "id": 23,
+      "id": 24,
       "make": "Fiat",
       "model": "500 e",
       "name": "Fiat 500 e",
@@ -740,7 +772,7 @@
       "adId": ""
     },
     {
-      "id": 24,
+      "id": 25,
       "make": "Opel",
       "model": "Corsa F",
       "name": "Opel Corsa F",
@@ -767,41 +799,9 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/df/dfd09f61-7aa4-4441-8e96-517161142507?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=45916734975136",
       "guarantee": false,
-      "adId": ""
-    },
-    {
-      "id": 25,
-      "make": "Suzuki",
-      "model": "Jimny",
-      "name": "Suzuki Jimny",
-      "variant": "Klima* *Allrad* *AHK",
-      "type": "",
-      "year": 2001,
-      "ez": "12/2001",
-      "km": 156400,
-      "ps": 82,
-      "kw": 60,
-      "fuel": "Benzin",
-      "gear": "",
-      "price": 2990,
-      "condition": "Gebraucht",
-      "unfallfrei": "",
-      "hubraum": "",
-      "schadstoff": "",
-      "scheckheft": "",
-      "nichtraucher": "",
-      "vorbesitzer": 0,
-      "tueren": "",
-      "sitzplaetze": 0,
-      "aussenfarbe": "",
-      "innenfarbe": "",
-      "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/4d/4d16d36d-dd8e-41a3-add1-116e10391441?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=58873065593248",
-      "guarantee": false,
-      "adId": "58873065593248"
+      "adId": "45916734975136"
     }
   ]
 }
