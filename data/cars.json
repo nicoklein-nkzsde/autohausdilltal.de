@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-01T12:44:59+00:00",
+  "syncedAt": "2026-12-02T11:28:47+00:00",
   "source": "live",
-  "count": 25,
+  "count": 27,
   "cars": [
     {
       "id": 1,
@@ -261,6 +261,38 @@
     },
     {
       "id": 9,
+      "make": "BMW",
+      "model": "X1",
+      "name": "BMW X1",
+      "variant": "20i Sport Line | Kamera |CarPlay M -Lenkrad",
+      "type": "SUV",
+      "year": 2021,
+      "ez": "04/2021",
+      "km": 53877,
+      "ps": 178,
+      "kw": 131,
+      "fuel": "Benzin",
+      "gear": "",
+      "price": 21798,
+      "condition": "Gebraucht",
+      "unfallfrei": "Ja",
+      "hubraum": "",
+      "schadstoff": "",
+      "scheckheft": "",
+      "nichtraucher": "",
+      "vorbesitzer": 0,
+      "tueren": "",
+      "sitzplaetze": 0,
+      "aussenfarbe": "",
+      "innenfarbe": "",
+      "polsterung": "",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/b3/b3c93538-a724-4197-bb5b-8bb076e89db0?rule=mo-1600",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "guarantee": false,
+      "adId": ""
+    },
+    {
+      "id": 10,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -292,7 +324,7 @@
       "adId": ""
     },
     {
-      "id": 10,
+      "id": 11,
       "make": "SEAT",
       "model": "Leon",
       "name": "SEAT Leon",
@@ -324,7 +356,39 @@
       "adId": ""
     },
     {
-      "id": 11,
+      "id": 12,
+      "make": "Audi",
+      "model": "A4 Avant",
+      "name": "Audi A4 Avant",
+      "variant": "quattro* *Multifunktionslenkrad",
+      "type": "KOMBI",
+      "year": 2012,
+      "ez": "06/2012",
+      "km": 165000,
+      "ps": 179,
+      "kw": 132,
+      "fuel": "Benzin",
+      "gear": "",
+      "price": 10900,
+      "condition": "Gebraucht",
+      "unfallfrei": "",
+      "hubraum": "",
+      "schadstoff": "",
+      "scheckheft": "",
+      "nichtraucher": "",
+      "vorbesitzer": 0,
+      "tueren": "",
+      "sitzplaetze": 0,
+      "aussenfarbe": "",
+      "innenfarbe": "",
+      "polsterung": "",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/b8/b8d0fc45-1654-4c92-8a95-aa80422a23b4?rule=mo-1600",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "guarantee": false,
+      "adId": ""
+    },
+    {
+      "id": 13,
       "make": "MINI",
       "model": "COOPER Countryman",
       "name": "MINI COOPER Countryman",
@@ -356,11 +420,11 @@
       "adId": ""
     },
     {
-      "id": 12,
+      "id": 14,
       "make": "Volkswagen",
       "model": "Golf",
       "name": "Volkswagen Golf",
-      "variant": "VIII.1.5 eTSI LIFE DSG | 150 PS | ACC | LED",
+      "variant": "VIII.1.5eTSI LIFE Lenkradheizung LED / ACC",
       "type": "",
       "year": 2025,
       "ez": "02/2025",
@@ -368,10 +432,10 @@
       "ps": 150,
       "kw": 110,
       "fuel": "Benzin",
-      "gear": "Automatik",
+      "gear": "",
       "price": 20995,
       "condition": "Gebraucht",
-      "unfallfrei": "",
+      "unfallfrei": "Ja",
       "hubraum": "",
       "schadstoff": "",
       "scheckheft": "",
@@ -382,13 +446,13 @@
       "aussenfarbe": "",
       "innenfarbe": "",
       "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/c1/c161485c-d2d7-46c5-a7c7-d296e3f4f17c?rule=mo-1600",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/a1/a1d2ab64-32a0-4f89-81d0-e08a112e9edf?rule=mo-1600",
       "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
       "adId": ""
     },
     {
-      "id": 13,
+      "id": 15,
       "make": "BMW",
       "model": "118",
       "name": "BMW 118",
@@ -420,7 +484,7 @@
       "adId": ""
     },
     {
-      "id": 14,
+      "id": 16,
       "make": "Ford",
       "model": "Kuga",
       "name": "Ford Kuga",
@@ -452,7 +516,7 @@
       "adId": ""
     },
     {
-      "id": 15,
+      "id": 17,
       "make": "Opel",
       "model": "Corsa E",
       "name": "Opel Corsa E",
@@ -484,7 +548,7 @@
       "adId": ""
     },
     {
-      "id": 16,
+      "id": 18,
       "make": "Kia",
       "model": "Sportage",
       "name": "Kia Sportage",
@@ -516,7 +580,7 @@
       "adId": ""
     },
     {
-      "id": 17,
+      "id": 19,
       "make": "BMW",
       "model": "530 d",
       "name": "BMW 530 d",
@@ -529,7 +593,7 @@
       "kw": 190,
       "fuel": "Diesel",
       "gear": "",
-      "price": 14900,
+      "price": 14600,
       "condition": "Gebraucht",
       "unfallfrei": "Ja",
       "hubraum": "",
@@ -548,7 +612,7 @@
       "adId": ""
     },
     {
-      "id": 18,
+      "id": 20,
       "make": "Opel",
       "model": "Insignia B",
       "name": "Opel Insignia B",
@@ -575,12 +639,12 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/24/24610f1e-6df5-4d25-a6ff-10bc1efc5738?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=51751027383200",
       "guarantee": false,
-      "adId": ""
+      "adId": "51751027383200"
     },
     {
-      "id": 19,
+      "id": 21,
       "make": "Opel",
       "model": "Astra",
       "name": "Opel Astra",
@@ -612,7 +676,7 @@
       "adId": ""
     },
     {
-      "id": 20,
+      "id": 22,
       "make": "BMW",
       "model": "Touring 540",
       "name": "BMW Touring 540",
@@ -639,12 +703,12 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/dd/dd189f38-3108-44e2-bf11-ec4e6e01cde6?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=51751027383200",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
-      "adId": "51751027383200"
+      "adId": ""
     },
     {
-      "id": 21,
+      "id": 23,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -676,7 +740,7 @@
       "adId": ""
     },
     {
-      "id": 22,
+      "id": 24,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -708,7 +772,7 @@
       "adId": ""
     },
     {
-      "id": 23,
+      "id": 25,
       "make": "Opel",
       "model": "Mokka",
       "name": "Opel Mokka",
@@ -740,7 +804,7 @@
       "adId": ""
     },
     {
-      "id": 24,
+      "id": 26,
       "make": "Fiat",
       "model": "500 e",
       "name": "Fiat 500 e",
@@ -772,7 +836,7 @@
       "adId": ""
     },
     {
-      "id": 25,
+      "id": 27,
       "make": "Opel",
       "model": "Corsa F",
       "name": "Opel Corsa F",
@@ -785,7 +849,7 @@
       "kw": 74,
       "fuel": "Benzin",
       "gear": "",
-      "price": 13900,
+      "price": 13500,
       "condition": "Gebraucht",
       "unfallfrei": "Ja",
       "hubraum": "",
@@ -799,9 +863,9 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/df/dfd09f61-7aa4-4441-8e96-517161142507?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=45916734975136",
+      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=40643609060096",
       "guarantee": false,
-      "adId": "45916734975136"
+      "adId": "40643609060096"
     }
   ]
 }
