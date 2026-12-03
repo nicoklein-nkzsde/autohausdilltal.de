@@ -1,42 +1,10 @@
 {
-  "syncedAt": "2026-12-02T11:28:47+00:00",
+  "syncedAt": "2026-12-03T22:54:07+00:00",
   "source": "live",
-  "count": 27,
+  "count": 28,
   "cars": [
     {
       "id": 1,
-      "make": "Audi",
-      "model": "RS5",
-      "name": "Audi RS5",
-      "variant": "RS 5 Coupe 4.2 FSI quattro 20 zoll V8 450ps",
-      "type": "SPORTWAGEN",
-      "year": 2010,
-      "ez": "12/2010",
-      "km": 120000,
-      "ps": 450,
-      "kw": 331,
-      "fuel": "Benzin",
-      "gear": "",
-      "price": 24995,
-      "condition": "Gebraucht",
-      "unfallfrei": "Ja",
-      "hubraum": "",
-      "schadstoff": "",
-      "scheckheft": "",
-      "nichtraucher": "",
-      "vorbesitzer": 0,
-      "tueren": "",
-      "sitzplaetze": 0,
-      "aussenfarbe": "",
-      "innenfarbe": "",
-      "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/9f/9fa3e710-1d5a-4799-9b2c-6a3ec5942670?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
-      "guarantee": false,
-      "adId": ""
-    },
-    {
-      "id": 2,
       "make": "Volkswagen",
       "model": "Tiguan",
       "name": "Volkswagen Tiguan",
@@ -68,7 +36,7 @@
       "adId": ""
     },
     {
-      "id": 3,
+      "id": 2,
       "make": "Mercedes-Benz",
       "model": "A",
       "name": "Mercedes-Benz A",
@@ -100,7 +68,7 @@
       "adId": ""
     },
     {
-      "id": 4,
+      "id": 3,
       "make": "BMW",
       "model": "Limousine",
       "name": "BMW Limousine",
@@ -132,7 +100,7 @@
       "adId": ""
     },
     {
-      "id": 5,
+      "id": 4,
       "make": "Mercedes-Benz",
       "model": "E 250",
       "name": "Mercedes-Benz E 250",
@@ -164,7 +132,7 @@
       "adId": ""
     },
     {
-      "id": 6,
+      "id": 5,
       "make": "BMW",
       "model": "Coupe 320",
       "name": "BMW Coupe 320",
@@ -196,7 +164,7 @@
       "adId": ""
     },
     {
-      "id": 7,
+      "id": 6,
       "make": "Volkswagen",
       "model": "Caddy",
       "name": "Volkswagen Caddy",
@@ -228,7 +196,7 @@
       "adId": ""
     },
     {
-      "id": 8,
+      "id": 7,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -260,7 +228,7 @@
       "adId": ""
     },
     {
-      "id": 9,
+      "id": 8,
       "make": "BMW",
       "model": "X1",
       "name": "BMW X1",
@@ -292,7 +260,7 @@
       "adId": ""
     },
     {
-      "id": 10,
+      "id": 9,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -324,7 +292,7 @@
       "adId": ""
     },
     {
-      "id": 11,
+      "id": 10,
       "make": "SEAT",
       "model": "Leon",
       "name": "SEAT Leon",
@@ -356,7 +324,7 @@
       "adId": ""
     },
     {
-      "id": 12,
+      "id": 11,
       "make": "Audi",
       "model": "A4 Avant",
       "name": "Audi A4 Avant",
@@ -388,7 +356,7 @@
       "adId": ""
     },
     {
-      "id": 13,
+      "id": 12,
       "make": "MINI",
       "model": "COOPER Countryman",
       "name": "MINI COOPER Countryman",
@@ -420,7 +388,7 @@
       "adId": ""
     },
     {
-      "id": 14,
+      "id": 13,
       "make": "Volkswagen",
       "model": "Golf",
       "name": "Volkswagen Golf",
@@ -452,7 +420,7 @@
       "adId": ""
     },
     {
-      "id": 15,
+      "id": 14,
       "make": "BMW",
       "model": "118",
       "name": "BMW 118",
@@ -484,7 +452,7 @@
       "adId": ""
     },
     {
-      "id": 16,
+      "id": 15,
       "make": "Ford",
       "model": "Kuga",
       "name": "Ford Kuga",
@@ -516,7 +484,7 @@
       "adId": ""
     },
     {
-      "id": 17,
+      "id": 16,
       "make": "Opel",
       "model": "Corsa E",
       "name": "Opel Corsa E",
@@ -548,7 +516,7 @@
       "adId": ""
     },
     {
-      "id": 18,
+      "id": 17,
       "make": "Kia",
       "model": "Sportage",
       "name": "Kia Sportage",
@@ -580,7 +548,7 @@
       "adId": ""
     },
     {
-      "id": 19,
+      "id": 18,
       "make": "BMW",
       "model": "530 d",
       "name": "BMW 530 d",
@@ -612,7 +580,7 @@
       "adId": ""
     },
     {
-      "id": 20,
+      "id": 19,
       "make": "Opel",
       "model": "Insignia B",
       "name": "Opel Insignia B",
@@ -639,9 +607,41 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/24/24610f1e-6df5-4d25-a6ff-10bc1efc5738?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=51751027383200",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
-      "adId": "51751027383200"
+      "adId": ""
+    },
+    {
+      "id": 20,
+      "make": "SEAT",
+      "model": "Leon",
+      "name": "SEAT Leon",
+      "variant": "FR 2.0 TDI PANO*BEATS*DCC*NAVI*18\"*SHZ",
+      "type": "",
+      "year": 2020,
+      "ez": "12/2020",
+      "km": 125009,
+      "ps": 150,
+      "kw": 110,
+      "fuel": "Diesel",
+      "gear": "",
+      "price": 16900,
+      "condition": "Gebraucht",
+      "unfallfrei": "Ja",
+      "hubraum": "",
+      "schadstoff": "",
+      "scheckheft": "",
+      "nichtraucher": "",
+      "vorbesitzer": 0,
+      "tueren": "",
+      "sitzplaetze": 0,
+      "aussenfarbe": "",
+      "innenfarbe": "",
+      "polsterung": "",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/c7/c7e601d4-6ef7-4fe7-a383-a6713b713ed0?rule=mo-1600",
+      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=57104036686848",
+      "guarantee": false,
+      "adId": "57104036686848"
     },
     {
       "id": 21,
@@ -773,6 +773,38 @@
     },
     {
       "id": 25,
+      "make": "Cupra",
+      "model": "Leon",
+      "name": "Cupra Leon",
+      "variant": "1.5 eTSI DSG*TRAVEL ASSIST*MEMORY*KAMERA",
+      "type": "",
+      "year": 2024,
+      "ez": "06/2024",
+      "km": 32916,
+      "ps": 150,
+      "kw": 110,
+      "fuel": "Benzin",
+      "gear": "Automatik",
+      "price": 24900,
+      "condition": "Gebraucht",
+      "unfallfrei": "Ja",
+      "hubraum": "",
+      "schadstoff": "",
+      "scheckheft": "",
+      "nichtraucher": "",
+      "vorbesitzer": 0,
+      "tueren": "",
+      "sitzplaetze": 0,
+      "aussenfarbe": "",
+      "innenfarbe": "",
+      "polsterung": "",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/98/98ea01fd-d5ca-41cd-b20b-c1cf19f40caa?rule=mo-1600",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
+      "guarantee": false,
+      "adId": ""
+    },
+    {
+      "id": 26,
       "make": "Opel",
       "model": "Mokka",
       "name": "Opel Mokka",
@@ -804,7 +836,7 @@
       "adId": ""
     },
     {
-      "id": 26,
+      "id": 27,
       "make": "Fiat",
       "model": "500 e",
       "name": "Fiat 500 e",
@@ -836,7 +868,7 @@
       "adId": ""
     },
     {
-      "id": 27,
+      "id": 28,
       "make": "Opel",
       "model": "Corsa F",
       "name": "Opel Corsa F",
