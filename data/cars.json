@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T22:54:07+00:00",
+  "syncedAt": "2026-12-04T12:15:46+00:00",
   "source": "live",
   "count": 28,
   "cars": [
@@ -639,9 +639,9 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/c7/c7e601d4-6ef7-4fe7-a383-a6713b713ed0?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=57104036686848",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
-      "adId": "57104036686848"
+      "adId": ""
     },
     {
       "id": 21,
@@ -895,9 +895,9 @@
       "innenfarbe": "",
       "polsterung": "",
       "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/df/dfd09f61-7aa4-4441-8e96-517161142507?rule=mo-1600",
-      "link": "https://suchen.mobile.de/fahrzeuge/details.html?id=40643609060096",
+      "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
-      "adId": "40643609060096"
+      "adId": ""
     }
   ]
 }
