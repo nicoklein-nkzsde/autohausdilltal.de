@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T16:31:52+00:00",
+  "syncedAt": "2026-12-08T18:51:28+00:00",
   "source": "live",
   "count": 28,
   "cars": [
@@ -529,7 +529,7 @@
       "kw": 136,
       "fuel": "Diesel",
       "gear": "",
-      "price": 19490,
+      "price": 18490,
       "condition": "Gebraucht",
       "unfallfrei": "Ja",
       "hubraum": "",
