@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-08T18:51:28+00:00",
+  "syncedAt": "2026-12-15T14:01:14+00:00",
   "source": "live",
-  "count": 28,
+  "count": 27,
   "cars": [
     {
       "id": 1,
@@ -613,38 +613,6 @@
     },
     {
       "id": 20,
-      "make": "SEAT",
-      "model": "Leon",
-      "name": "SEAT Leon",
-      "variant": "FR 2.0 TDI PANO*BEATS*DCC*NAVI*18\"*SHZ",
-      "type": "",
-      "year": 2020,
-      "ez": "12/2020",
-      "km": 125009,
-      "ps": 150,
-      "kw": 110,
-      "fuel": "Diesel",
-      "gear": "",
-      "price": 16900,
-      "condition": "Gebraucht",
-      "unfallfrei": "Ja",
-      "hubraum": "",
-      "schadstoff": "",
-      "scheckheft": "",
-      "nichtraucher": "",
-      "vorbesitzer": 0,
-      "tueren": "",
-      "sitzplaetze": 0,
-      "aussenfarbe": "",
-      "innenfarbe": "",
-      "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/c7/c7e601d4-6ef7-4fe7-a383-a6713b713ed0?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
-      "guarantee": false,
-      "adId": ""
-    },
-    {
-      "id": 21,
       "make": "Opel",
       "model": "Astra",
       "name": "Opel Astra",
@@ -676,7 +644,7 @@
       "adId": ""
     },
     {
-      "id": 22,
+      "id": 21,
       "make": "BMW",
       "model": "Touring 540",
       "name": "BMW Touring 540",
@@ -708,7 +676,7 @@
       "adId": ""
     },
     {
-      "id": 23,
+      "id": 22,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -740,7 +708,7 @@
       "adId": ""
     },
     {
-      "id": 24,
+      "id": 23,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -772,7 +740,7 @@
       "adId": ""
     },
     {
-      "id": 25,
+      "id": 24,
       "make": "Cupra",
       "model": "Leon",
       "name": "Cupra Leon",
@@ -804,7 +772,7 @@
       "adId": ""
     },
     {
-      "id": 26,
+      "id": 25,
       "make": "Opel",
       "model": "Mokka",
       "name": "Opel Mokka",
@@ -836,7 +804,7 @@
       "adId": ""
     },
     {
-      "id": 27,
+      "id": 26,
       "make": "Fiat",
       "model": "500 e",
       "name": "Fiat 500 e",
@@ -868,7 +836,7 @@
       "adId": ""
     },
     {
-      "id": 28,
+      "id": 27,
       "make": "Opel",
       "model": "Corsa F",
       "name": "Opel Corsa F",
