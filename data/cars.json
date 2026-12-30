@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-30T11:21:38+00:00",
+  "syncedAt": "2026-12-30T17:21:41+00:00",
   "source": "live",
-  "count": 28,
+  "count": 26,
   "cars": [
     {
       "id": 1,
@@ -326,38 +326,6 @@
     {
       "id": 11,
       "make": "Volkswagen",
-      "model": "Golf",
-      "name": "Volkswagen Golf",
-      "variant": "VIII.1.5eTSI LIFE Lenkradheizung LED / ACC",
-      "type": "",
-      "year": 2025,
-      "ez": "02/2025",
-      "km": 51606,
-      "ps": 150,
-      "kw": 110,
-      "fuel": "Benzin",
-      "gear": "",
-      "price": 19490,
-      "condition": "Gebraucht",
-      "unfallfrei": "Ja",
-      "hubraum": "",
-      "schadstoff": "",
-      "scheckheft": "",
-      "nichtraucher": "",
-      "vorbesitzer": 0,
-      "tueren": "",
-      "sitzplaetze": 0,
-      "aussenfarbe": "",
-      "innenfarbe": "",
-      "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/27/273fe448-8f60-496d-aa78-e5a2d2bddf6b?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
-      "guarantee": false,
-      "adId": ""
-    },
-    {
-      "id": 12,
-      "make": "Volkswagen",
       "model": "R-Line",
       "name": "Volkswagen R-Line",
       "variant": "190PS DSG | HUD | 360° | Massage - 8-fach",
@@ -388,7 +356,7 @@
       "adId": ""
     },
     {
-      "id": 13,
+      "id": 12,
       "make": "Audi",
       "model": "A4 Avant",
       "name": "Audi A4 Avant",
@@ -420,7 +388,7 @@
       "adId": ""
     },
     {
-      "id": 14,
+      "id": 13,
       "make": "BMW",
       "model": "118",
       "name": "BMW 118",
@@ -452,7 +420,7 @@
       "adId": ""
     },
     {
-      "id": 15,
+      "id": 14,
       "make": "Opel",
       "model": "Corsa E",
       "name": "Opel Corsa E",
@@ -484,39 +452,7 @@
       "adId": ""
     },
     {
-      "id": 16,
-      "make": "Ford",
-      "model": "Kuga",
-      "name": "Ford Kuga",
-      "variant": "Cool & connect Verkauf nur an Gewerbe",
-      "type": "SUV",
-      "year": 2018,
-      "ez": "12/2018",
-      "km": 111000,
-      "ps": 150,
-      "kw": 110,
-      "fuel": "Benzin",
-      "gear": "",
-      "price": 6200,
-      "condition": "Gebraucht",
-      "unfallfrei": "",
-      "hubraum": "",
-      "schadstoff": "",
-      "scheckheft": "",
-      "nichtraucher": "",
-      "vorbesitzer": 0,
-      "tueren": "",
-      "sitzplaetze": 0,
-      "aussenfarbe": "",
-      "innenfarbe": "",
-      "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/f7/f7010344-496c-4ffb-b510-0570d1d001ae?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
-      "guarantee": false,
-      "adId": ""
-    },
-    {
-      "id": 17,
+      "id": 15,
       "make": "Kia",
       "model": "Sportage",
       "name": "Kia Sportage",
@@ -548,7 +484,7 @@
       "adId": ""
     },
     {
-      "id": 18,
+      "id": 16,
       "make": "Opel",
       "model": "Insignia B",
       "name": "Opel Insignia B",
@@ -580,7 +516,7 @@
       "adId": ""
     },
     {
-      "id": 19,
+      "id": 17,
       "make": "BMW",
       "model": "530 d",
       "name": "BMW 530 d",
@@ -612,7 +548,7 @@
       "adId": ""
     },
     {
-      "id": 20,
+      "id": 18,
       "make": "Opel",
       "model": "Astra",
       "name": "Opel Astra",
@@ -644,7 +580,7 @@
       "adId": ""
     },
     {
-      "id": 21,
+      "id": 19,
       "make": "BMW",
       "model": "Touring 540",
       "name": "BMW Touring 540",
@@ -676,7 +612,7 @@
       "adId": ""
     },
     {
-      "id": 22,
+      "id": 20,
       "make": "Opel",
       "model": "Corsa F",
       "name": "Opel Corsa F",
@@ -708,7 +644,7 @@
       "adId": ""
     },
     {
-      "id": 23,
+      "id": 21,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -740,7 +676,7 @@
       "adId": ""
     },
     {
-      "id": 24,
+      "id": 22,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -772,7 +708,7 @@
       "adId": ""
     },
     {
-      "id": 25,
+      "id": 23,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -804,7 +740,7 @@
       "adId": ""
     },
     {
-      "id": 26,
+      "id": 24,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -836,7 +772,7 @@
       "adId": ""
     },
     {
-      "id": 27,
+      "id": 25,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -862,13 +798,13 @@
       "aussenfarbe": "",
       "innenfarbe": "",
       "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/d8/d8c16b99-db81-4917-b0eb-1f084f9f210a?rule=mo-1600",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/8f/8fee6cc0-aaff-4930-a293-0c51e41a6f08?rule=mo-1600",
       "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
       "adId": ""
     },
     {
-      "id": 28,
+      "id": 26,
       "make": "Fiat",
       "model": "500 e",
       "name": "Fiat 500 e",
