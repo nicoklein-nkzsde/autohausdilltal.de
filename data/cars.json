@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-30T17:21:41+00:00",
+  "syncedAt": "2027-01-01T01:46:52+00:00",
   "source": "live",
-  "count": 26,
+  "count": 25,
   "cars": [
     {
       "id": 1,
@@ -421,38 +421,6 @@
     },
     {
       "id": 14,
-      "make": "Opel",
-      "model": "Corsa E",
-      "name": "Opel Corsa E",
-      "variant": "Edition, Sitz - Lenkradheizung, 4-TÜRIG",
-      "type": "KLEINWAGEN",
-      "year": 2018,
-      "ez": "04/2018",
-      "km": 74900,
-      "ps": 90,
-      "kw": 66,
-      "fuel": "Benzin",
-      "gear": "",
-      "price": 7990,
-      "condition": "Gebraucht",
-      "unfallfrei": "Ja",
-      "hubraum": "",
-      "schadstoff": "",
-      "scheckheft": "",
-      "nichtraucher": "",
-      "vorbesitzer": 0,
-      "tueren": "",
-      "sitzplaetze": 0,
-      "aussenfarbe": "",
-      "innenfarbe": "",
-      "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/d6/d65013d7-1afc-4df0-babf-5af1db9f8c6d?rule=mo-1600",
-      "link": "https://home.mobile.de/TDAUTOMOBILE",
-      "guarantee": false,
-      "adId": ""
-    },
-    {
-      "id": 15,
       "make": "Kia",
       "model": "Sportage",
       "name": "Kia Sportage",
@@ -484,7 +452,7 @@
       "adId": ""
     },
     {
-      "id": 16,
+      "id": 15,
       "make": "Opel",
       "model": "Insignia B",
       "name": "Opel Insignia B",
@@ -516,7 +484,7 @@
       "adId": ""
     },
     {
-      "id": 17,
+      "id": 16,
       "make": "BMW",
       "model": "530 d",
       "name": "BMW 530 d",
@@ -548,7 +516,7 @@
       "adId": ""
     },
     {
-      "id": 18,
+      "id": 17,
       "make": "Opel",
       "model": "Astra",
       "name": "Opel Astra",
@@ -580,7 +548,7 @@
       "adId": ""
     },
     {
-      "id": 19,
+      "id": 18,
       "make": "BMW",
       "model": "Touring 540",
       "name": "BMW Touring 540",
@@ -612,7 +580,7 @@
       "adId": ""
     },
     {
-      "id": 20,
+      "id": 19,
       "make": "Opel",
       "model": "Corsa F",
       "name": "Opel Corsa F",
@@ -644,7 +612,7 @@
       "adId": ""
     },
     {
-      "id": 21,
+      "id": 20,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -676,7 +644,7 @@
       "adId": ""
     },
     {
-      "id": 22,
+      "id": 21,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -708,7 +676,7 @@
       "adId": ""
     },
     {
-      "id": 23,
+      "id": 22,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -740,7 +708,7 @@
       "adId": ""
     },
     {
-      "id": 24,
+      "id": 23,
       "make": "Renault",
       "model": "Kangoo Rapid",
       "name": "Renault Kangoo Rapid",
@@ -772,7 +740,7 @@
       "adId": ""
     },
     {
-      "id": 25,
+      "id": 24,
       "make": "Volkswagen",
       "model": "Passat Variant",
       "name": "Volkswagen Passat Variant",
@@ -798,13 +766,13 @@
       "aussenfarbe": "",
       "innenfarbe": "",
       "polsterung": "",
-      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/8f/8fee6cc0-aaff-4930-a293-0c51e41a6f08?rule=mo-1600",
+      "imageUrl": "https://img.classistatic.de/api/v1/mo-prod/images/0e/0efd957f-d8b3-4fb8-a0ef-abf00b6282ae?rule=mo-1600",
       "link": "https://home.mobile.de/TDAUTOMOBILE",
       "guarantee": false,
       "adId": ""
     },
     {
-      "id": 26,
+      "id": 25,
       "make": "Fiat",
       "model": "500 e",
       "name": "Fiat 500 e",
